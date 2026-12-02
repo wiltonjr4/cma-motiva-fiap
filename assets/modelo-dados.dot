@@ -1,0 +1,29 @@
+digraph CMA {
+graph [bgcolor="#F8FAFC", pad=0.3, nodesep=0.35, ranksep=0.55, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l]; node [shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#B5C5D5", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.15", fontcolor="#152B3F"]; edge [color="#647D91", fontname="DejaVu Sans", fontsize=10, fontcolor="#42566B", arrowsize=0.7];
+graph [rankdir=TB,label="CMA  |  Modelo lógico de dados"];
+ ativo [label="ATIVOS
+PK ativo_id
+Tipo · local · criticidade",fillcolor="#E3EEF7"];
+ obs [label="OBSERVAÇÕES
+PK observacao_id
+FK ativo_id
+Estado · janela · métricas"];
+ al [label="ALARMES
+PK alarme_id
+FK ativo_id
+Evento · severidade"];
+ man [label="MANUTENÇÕES
+PK manutencao_id
+FK ativo_id
+Tipo · status · resultado"];
+ dg [label="DIAGNÓSTICOS
+PK diagnostico_id
+FK ativo_id, observacao_id
+IS · risco · ação · versão",fillcolor="#DCEFE8"];
+ rev [label="DECISÕES
+PK decisao_id
+FK diagnostico_id
+Responsável · ação · motivo",fillcolor="#DCEFE8"];
+ ativo->obs [label="1 : 0..N"]; ativo->al [label="1 : 0..N"]; ativo->man [label="1 : 0..N"]; ativo->dg [label="1 : 0..N"]; obs->dg [label="1 : 0..N"]; dg->rev [label="1 : 0..N"]; {rank=same;obs;al;man;}
+
+}

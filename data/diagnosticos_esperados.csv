@@ -1,0 +1,4 @@
+ativo_id,is,condicao,inclinacao,r2,previsao_7d,risco_proxy,criticidade,prioridade,classe,regra,acao
+CFTV-001,96.32,normal,,,,3.68,3,2.208,P3,6,monitorar
+PMV-002,73.7,atencao,-2.925,0.99890543,52.85,47.15,4,37.72,P2,4,programar manutencao com inspecao
+CBX-003,36,critica,,,,64,5,64,P0,1,priorizar atendimento imediato

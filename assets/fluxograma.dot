@@ -1,0 +1,21 @@
+digraph CMA {
+graph [bgcolor="#F8FAFC", pad=0.3, nodesep=0.35, ranksep=0.55, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l]; node [shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#B5C5D5", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.15", fontcolor="#152B3F"]; edge [color="#647D91", fontname="DejaVu Sans", fontsize=10, fontcolor="#42566B", arrowsize=0.7];
+graph [rankdir=TB,label="CMA  |  Fluxo de diagnóstico por ativo"];
+ a [label="Receber janela e validar dados",fillcolor="#E3EEF7"];
+ b [label="Falha essencial
+confirmada?",shape=diamond];
+ c [label="Dados suficientes
+e atuais?",shape=diamond];
+ d [label="Crítica · P0
+Calcular IS/P apenas se possível",fillcolor="#FCE6E1"];
+ e [label="Indeterminada
+Verificar dados · P1 ou P2",fillcolor="#FFF2DB"];
+ f [label="Calcular IS e condição
+Avaliar tendência elegível"];
+ g [label="Calcular F e P
+Aplicar regras em precedência"];
+ h [label="Salvar diagnóstico e evidências
+Ordenar fila · apresentar ao gestor",fillcolor="#DCEFE8"];
+ a->b; b->d [label="sim"]; b->c [label="não"]; c->e [label="não"]; c->f [label="sim"]; f->g->h; d->h; e->h;
+
+}

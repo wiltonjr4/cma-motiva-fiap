@@ -1,0 +1,8 @@
+ativo_id,fim_utc,dia,is_observado,is_ajustado,cobertura_pct,versao_regra,origem
+PMV-002,2026-11-26T12:00:00Z,0,91.0,90.875,100,0.1,indice_simulado
+PMV-002,2026-11-27T12:00:00Z,1,88.0,87.95,100,0.1,indice_simulado
+PMV-002,2026-11-28T12:00:00Z,2,85.0,85.025,100,0.1,indice_simulado
+PMV-002,2026-11-29T12:00:00Z,3,82.0,82.1,100,0.1,indice_simulado
+PMV-002,2026-11-30T12:00:00Z,4,79.0,79.175,100,0.1,indice_simulado
+PMV-002,2026-12-01T12:00:00Z,5,76.0,76.25,100,0.1,indice_simulado
+PMV-002,2026-12-02T12:00:00Z,6,73.7,73.325,100,0.1,calculado

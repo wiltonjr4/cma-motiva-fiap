@@ -1,0 +1,24 @@
+digraph CMA {
+graph [bgcolor="#F8FAFC", pad=0.3, nodesep=0.35, ranksep=0.55, fontname="DejaVu Sans", fontsize=20, labelloc=t, labeljust=l]; node [shape=box, style="rounded,filled", fillcolor="#FFFFFF", color="#B5C5D5", fontname="DejaVu Sans", fontsize=12, margin="0.20,0.15", fontcolor="#152B3F"]; edge [color="#647D91", fontname="DejaVu Sans", fontsize=10, fontcolor="#42566B", arrowsize=0.7];
+graph [rankdir=TB, label="CMA  |  Arquitetura conceitual · Sprint 1"];
+ fontes [label="01  FONTES
+CSV / JSON simulados · futura telemetria autorizada",fillcolor="#E3EEF7"];
+ ingest [label="02  INTEGRAÇÃO E QUALIDADE
+Validar · normalizar · deduplicar"];
+ quar [label="Quarentena
+Registros inválidos",fillcolor="#FFF2DB"];
+ banco [label="03  PERSISTÊNCIA · SQLite
+Ativos · observações · alarmes · manutenções",shape=cylinder,fillcolor="#E3EEF7"];
+ analise [label="04  MOTOR ANALÍTICO
+IS · condição · tendência · regressão"];
+ decisao [label="05  MOTOR DE DECISÃO
+Criticidade · risco relativo · regras · justificativa"];
+ hist [label="Histórico de diagnósticos
+Evidências · versões · decisões",shape=cylinder];
+ painel [label="06  PAINEL E REVISÃO HUMANA
+Fila · gráficos · mapa · histórico",fillcolor="#DCEFE8"];
+ equipe [label="Equipe de operação e manutenção
+Aprovação · inspeção · registro de resultado",fillcolor="#DCEFE8"];
+ fontes->ingest->banco->analise->decisao->painel->equipe; ingest->quar [label="inválidos"]; decisao->hist; hist->painel; equipe->hist [label="decisão",constraint=false]; equipe->ingest [label="novos registros",style=dashed,constraint=false];
+
+}

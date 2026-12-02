@@ -1,0 +1,4 @@
+ativo_id,tipo,rodovia,km,sentido,latitude,longitude,fabricante,modelo,data_instalacao,criticidade,justificativa_criticidade
+CFTV-001,CFTV,DEMO-01,12,norte,-23.15,-45.9,,,,3,Cobertura alternativa parcial
+PMV-002,PMV,DEMO-01,35,sul,-23.2,-45.8,,,,4,Alto fluxo e cobertura limitada
+CBX-003,CBX,DEMO-01,48,norte,-23.24,-45.7,,,,5,Funcao essencial sem alternativa suficiente

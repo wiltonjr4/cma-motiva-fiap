@@ -1,0 +1,4 @@
+observacao_id,ativo_id,inicio_utc,fim_utc,ultima_telemetria_utc,estado,falha_essencial_confirmada,disponibilidade_pct,qualidade_funcional_pct,cobertura_pct,horas_operacao_acumuladas,fonte
+OBS-CFTV-001-D6,CFTV-001,2026-12-01T12:00:00Z,2026-12-02T12:00:00Z,2026-12-02T12:00:00Z,operante,0,99.8,98,100,5000,simulacao
+OBS-PMV-002-D6,PMV-002,2026-12-01T12:00:00Z,2026-12-02T12:00:00Z,2026-12-02T12:00:00Z,degradado,0,98,75,100,6400,simulacao
+OBS-CBX-003-D6,CBX-003,2026-12-01T12:00:00Z,2026-12-02T12:00:00Z,2026-12-02T12:00:00Z,indisponivel,1,90,0,100,3200,simulacao

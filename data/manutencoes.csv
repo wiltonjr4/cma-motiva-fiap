@@ -1,0 +1,4 @@
+manutencao_id,ativo_id,abertura_utc,fechamento_utc,tipo,descricao,status,resultado
+MAN-001,CFTV-001,2026-11-15T12:00:00Z,2026-11-15T13:00:00Z,preventiva,Limpeza de lente,encerrada,Teste funcional aprovado
+MAN-002,PMV-002,2026-11-20T12:00:00Z,2026-11-20T14:00:00Z,preventiva,Inspecao de modulos,encerrada,Teste funcional aprovado
+MAN-003,CBX-003,2026-12-02T12:00:00Z,,corretiva,Reparo apos falha confirmada,aberta,
